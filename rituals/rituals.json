@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "plan_id": "FCP1",
+  "edition_key": "ritual_semantics",
+  "description": "Kernel rituals — natural language phrases only; no Grok slash catalog (host-generic)",
+  "execute_personas": ["orchestrator", "operator", "reviewer"],
+  "execute_notes": {
+    "default_delegate": "operator",
+    "slash_surface": "off — map host vendor commands locally; product glossary lives with host docs",
+    "discuss_family": "discuss_topic + discuss_plan only; no collab metaloop (lab only)"
+  },
+  "rituals": [
+    {
+      "ritual_id": "discuss_topic",
+      "phrases": ["discuss:", "discuss "],
+      "sot_path": "plans/plan-draft-entry-plan-draft.md",
+      "sot_section": "discuss topic",
+      "build_gate": "no_file_until_update_plan",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "discuss_plan",
+      "phrases": ["discuss plan", "discuss-plan:", "planning question:", "before we draft:"],
+      "sot_path": "plans/plan-draft-entry-plan-draft.md",
+      "sot_section": "discuss plan",
+      "build_gate": "no_file_until_update_plan",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "update_plan",
+      "phrases": ["update plan", "draft plan"],
+      "sot_path": "${AGENT_HOME}/skills/plan-draft/SKILL.md",
+      "build_gate": "plan_md_only_until_build",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "refine_plan",
+      "phrases": ["refine", "refine plan", "refine plan-draft"],
+      "sot_path": "${AGENT_HOME}/skills/plan-draft/SKILL.md",
+      "build_gate": "plan_md_only_until_build",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "term_help",
+      "phrases": ["clarify term", "what does ", "meaning of "],
+      "sot_path": "product/docs/FRAMEWORK_ENTRY_USER.md",
+      "build_gate": "term_help_only",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "promote_build",
+      "phrases": ["promote", "build", "build Wave", "just build", "skip plan workflow"],
+      "sot_path": "${AGENT_HOME}/skills/plan-draft/SKILL.md",
+      "build_gate": "build_explicit",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "delegate_task",
+      "phrases": ["delegate task", "execution operator", "run on host"],
+      "sot_path": "product/docs/PLAN_BUILD_LIFECYCLE.md",
+      "sot_section": "Outcome yes, channel no",
+      "build_gate": "orchestrate_only",
+      "grok_skill": null,
+      "execute": "operator"
+    },
+    {
+      "ritual_id": "e2e_cycle",
+      "phrases": ["run e2e", "e2e cycle", "start e2e", "close e2e loop", "finish e2e cycle"],
+      "sot_path": "flows/e2e.flow.product.md",
+      "build_gate": "finite_cycle_then_optional_update_plan",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    },
+    {
+      "ritual_id": "breakthrough",
+      "phrases": ["/breakthrough", "breakthrough", "lock this", "remember permanently", "canonical"],
+      "sot_path": "product/docs/BREAKTHROUGH.md",
+      "build_gate": "user_confirm_memory_only",
+      "grok_skill": null,
+      "execute": "orchestrator"
+    }
+  ]
+}

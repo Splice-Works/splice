@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "plan_id": "FCP1",
+  "product_id": "FCP1-kernel",
+  "product_name": "Splice (kernel)",
+  "license": "Apache-2.0",
+  "license_path": "LICENSE",
+  "edition_default": "framework-v1-kernel",
+  "description": "Normative spine \u2014 meta, proposal, plan lifecycle, skills subset A\u2032. Host-generic: no required PCVH paths (KGEN1). PCVH/staging adapters are separate.",
+  "path_variables": {
+    "AGENT_HOME": "Host agent config root (skills, bootstrap). Resolve at install/export.",
+    "HUB_ROOT": "Kernel checkout root (submodule path in sandbox or standalone clone).",
+    "CANON_ROOT": "Root from which canon files are readable at runtime. Generic hosts: often HUB_ROOT or export flatten root. PCVH: typically /out/workspace/.splice/canon (set only in cage adapters)."
+  },
+  "hub_root": "${HUB_ROOT}",
+  "agent_home": "${AGENT_HOME}",
+  "notes": {
+    "kernel_lane": "Promote to splice.git via PR; sandbox pins this repo as submodule kernel/",
+    "skills_subset": "A\u2032 \u2014 plan-draft, spec-lock, clarify, details, plan-review, eureka; not full lab slash",
+    "draft_plan_flow": "flows/draft-plan.flow.product.md \u2014 Q1 full lifecycle doc",
+    "mgt1_ka_w4": "superseded by W5/W6",
+    "mgt1_ka_status": "activated on private staging (W6 2026-07-20); L2 active-provisional; version mgt1-kernel-candidate-2026-07-20",
+    "kgen1": "W0.5\u2013W4 2026-08-05 complete: host-generic kernel export, rituals.json, PRODUCT_MANIFEST self-include on stage"
+  },
+  "fcp": [
+    {
+      "id": "T0",
+      "path": "config/FRAMEWORK_INJECTION_T0.product.md",
+      "host_class": "generic"
+    },
+    {
+      "id": "CANON1",
+      "path": "runbooks/CANON_AUTHORITY.product.md",
+      "host_class": "generic"
+    },
+    {
+      "id": "TOOL1",
+      "path": "runbooks/AGENT_TOOL_CANON.product.md",
+      "host_class": "generic"
+    },
+    {
+      "id": "CANON_INDEX",
+      "path": "config/CANON_INDEX.product.md",
+      "host_class": "generic"
+    },
+    {
+      "id": "PLAN_DRAFT_SKILL",
+      "path": "agent-home/skills/plan-draft/SKILL.md",
+      "host_class": "generic"
+    }
+  ],
+  "ffp": [
+    {
+      "id": "product_manifest_kernel",
+      "path": "PRODUCT_MANIFEST.json",
+      "edition_key": "pdp",
+      "host_class": "generic",
+      "notes": "Self-include; export remaps to PRODUCT_MANIFEST.json at stage root (KGEN1 W4)"
+    },
+    {
+      "id": "license",
+      "path": "LICENSE",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "authors",
+      "path": "AUTHORS.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "trademark",
+      "path": "TRADEMARK.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "readme_kernel",
+      "path": "README.md",
+      "edition_key": "pdp",
+      "host_class": "dual"
+    },
+    {
+      "id": "framework_entry_user",
+      "path": "docs/FRAMEWORK_ENTRY_USER.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "collaboration_proposal",
+      "path": "docs/COLLABORATION_PROPOSAL.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "collaboration_product",
+      "path": "docs/COLLABORATION.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "meta_goal_versions",
+      "path": "docs/META_GOAL_VERSIONS.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "meta_goal_context",
+      "path": "docs/META_GOAL_PRODUCT_CONTEXT.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "persona_behavior",
+      "path": "docs/PERSONA_BEHAVIOR.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "framework_story",
+      "path": "docs/FRAMEWORK_STORY.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "equal_footing_intent",
+      "path": "docs/EQUAL_FOOTING_INTENT.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "breakthrough_product",
+      "path": "docs/BREAKTHROUGH.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "plan_build_lifecycle",
+      "path": "docs/PLAN_BUILD_LIFECYCLE.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "plan_draft_entry",
+      "path": "plans/plan-draft-entry.product.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "draft_plan_flow",
+      "path": "flows/draft-plan.flow.product.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "e2e_flow",
+      "path": "flows/e2e.flow.product.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "incident_lessons_flow",
+      "path": "flows/incident-lessons.flow.product.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "aor1_pdp",
+      "path": "docs/AOR1.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "host_personas",
+      "path": "docs/HOST_PERSONAS.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "peer_protocol",
+      "path": "docs/PEER_PROTOCOL.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "amr1_pdp",
+      "path": "docs/AMR1.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "amr1_confidence",
+      "path": "runbooks/AMR1_CONFIDENCE_CONVENTION.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memory_plane_query_md",
+      "path": "runbooks/MEMORY_PLANE_QUERY.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "rec1_capture",
+      "path": "runbooks/REC1_CAPTURE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "recall_index",
+      "path": "scripts/recall_index.py",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memloop1_pdp",
+      "path": "docs/MEMLOOP1.product.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memloop1_retrieve",
+      "path": "runbooks/MEMLOOP1_RETRIEVE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memloop1_capture",
+      "path": "runbooks/MEMLOOP1_CAPTURE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memloop1_ltl1",
+      "path": "runbooks/MEMLOOP1_LTL1.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "memory_plane_query",
+      "path": "scripts/memory_plane_query.py",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "lessons_query",
+      "path": "scripts/lessons-query.py",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_readme",
+      "path": "inc1/README.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_lessons_index",
+      "path": "inc1/audit/LESSONS_INDEX.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_lcand_index",
+      "path": "inc1/audit/LESSON_CANDIDATES_INDEX.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_incidents_readme",
+      "path": "inc1/audit/incidents/README.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_lcand_readme",
+      "path": "inc1/audit/lesson-candidates/README.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_incident_template",
+      "path": "inc1/templates/INCIDENT_TEMPLATE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc1_lcand_template",
+      "path": "inc1/templates/LCAND_TEMPLATE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "inc_ll_pdp",
+      "path": "docs/SELF_IMPROVEMENT_INC_LL.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "flow_index_kernel",
+      "path": "flows/FLOW_INDEX.kernel.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "framework_entry_bootstrap_generic",
+      "path": "adapter/shared/FRAMEWORK_ENTRY_BOOTSTRAP.generic.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "session_start_generic",
+      "path": "adapter/shared/SESSION_START.generic.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "orchestrator_rules_generic",
+      "path": "adapter/shared/ORCHESTRATOR_RULES.generic.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "rituals_json",
+      "path": "rituals/rituals.json",
+      "edition_key": "ritual_semantics",
+      "host_class": "generic"
+    },
+    {
+      "id": "skill_spec_lock",
+      "path": "agent-home/skills/spec-lock/SKILL.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "skill_clarify",
+      "path": "agent-home/skills/clarify/SKILL.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "skill_details",
+      "path": "agent-home/skills/details/SKILL.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "skill_plan_review",
+      "path": "agent-home/skills/plan-review/SKILL.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "skill_eureka",
+      "path": "agent-home/skills/eureka/SKILL.md",
+      "edition_key": "plan_draft",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_activated",
+      "path": "docs/mgt1/ACTIVATED.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_dormant",
+      "path": "docs/mgt1/DORMANT.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_pointers",
+      "path": "docs/mgt1/POINTERS.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_tree",
+      "path": "docs/mgt1/META_GOAL_TREE.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_seed",
+      "path": "docs/mgt1/SEED_LOCKED.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_min_pack_v0",
+      "path": "docs/mgt1/min_pack/MIN_PACK_V0.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_min_pack_l2",
+      "path": "docs/mgt1/min_pack/MIN_PACK_L2.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_min_pack_l2_meta",
+      "path": "docs/mgt1/min_pack/MIN_PACK_L2.active-provisional.yaml",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_connectives_always_on",
+      "path": "docs/mgt1/story/CONNECTIVES_ALWAYS_ON.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_connectives_provenance",
+      "path": "docs/mgt1/story/CONNECTIVES_ALWAYS_ON.provenance.yaml",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_connectives_full",
+      "path": "docs/mgt1/story/STORY_PACKAGE_CONNECTIVES.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_scars",
+      "path": "docs/mgt1/story/SCARS_HIGH_BLAST.md",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_breakglass_inc_template",
+      "path": "docs/mgt1/templates/break-glass/INC.md.template",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    },
+    {
+      "id": "mgt1_breakglass_events_example",
+      "path": "docs/mgt1/templates/break-glass/events.jsonl.example",
+      "edition_key": "pdp",
+      "host_class": "generic"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+generated: true
+role: bounded_always_on_connectives
+status: non-normative
+version: mgt1-kernel-candidate-2026-07-20
+line_count: 8
+content_hash: 25b8a6d745974367b5205210657845ec859019498ab105ce50761f988d29120c
+extraction_source: tmp/mgt1-entropy-practice/story/STORY_PACKAGE_CONNECTIVES_2026-07-19.md
+extraction_source_hash: 8dbc0df7e90a3746276024156f664c9f079bd516e80b0ab722c76c34714ba4a3
+extraction_sections: "A-C + operator Q2 lock (leap=hypothesis prop-b82b6798)"
+wave: MGT1-KA-W3-remediation

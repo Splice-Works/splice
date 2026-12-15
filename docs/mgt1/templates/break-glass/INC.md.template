@@ -1,0 +1,25 @@
+# Break-glass INC — wave {{WAVE_ID}}
+
+| Field | Value |
+|-------|--------|
+| **wave_id** | {{WAVE_ID}} |
+| **entered_utc** | {{ENTERED_UTC}} |
+| **prior_climate** | explore \| learn \| ship |
+| **mo** | mo.high_precision |
+| **residual_accepted** | {{RESIDUAL}} |
+| **operator_confirm_text** | pending at open; append residual_accept events (see events.jsonl) |
+| **objective** | {{OBJECTIVE}} |
+| **closed_utc** | {{CLOSED_UTC}} |
+| **outcome** | {{OUTCOME}} |
+| **closed_by_operator** | yes / pending |
+
+## Steps (prose)
+
+1. …
+2. …
+
+## Notes
+
+- Pair with `events.jsonl` (append-only).  
+- No secrets/tokens in this file.  
+- Close only with operator confirm + demote from mo.high_precision.

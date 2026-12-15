@@ -1,0 +1,29 @@
+status: active
+promoted: true
+promoted_utc: 20260721T012029Z
+version: mgt1-kernel-candidate-2026-07-20
+content_hash: 9634e50f288919ef0599a2f937ed43987e3a0c37d355adfcb422212dfe1163af
+installed_file_hash: 9634e50f288919ef0599a2f937ed43987e3a0c37d355adfcb422212dfe1163af
+install_note: "2026-07-21 operator promote — de-provisional; canary series + dual ACK stake-channel"
+source_path: docs/mgt1/min_pack/MIN_PACK_L2.md
+kernel_path: docs/mgt1/min_pack/MIN_PACK_L2.md
+evidence: research/mgt1-framework-practice/runs/2026-07-20_tree-l2-canary-criterion-fidelity/
+promote_authority: operator
+conflict_note: META chronology vs tree vs v0 vs L2 — name conflict; do not silently pick (L2.name-meta-policy-conflict)
+de_provisional: done — operator promote 2026-07-21
+dormant: false
+load_via_session_start: true
+load_via_t0: false
+bootstrap_load: true
+bootstrap_note: "active L2 required in SESSION_START Step 1 after go"
+refine_note: "promoted after stake-channel wave; next = tree commitment-channel reframe (MGT1-TR)"
+wave: MGT1-KA-W6-L2-promoted-20260721
+prior_wave: MGT1-KA-W6-L2-stake-channel-20260721
+stake_channel_note: "epistemic halt; token-as-criterion; mini-debate skip; SCARS contract-artifact"
+promote_note: "framework holds common mistakes; optional overshoot accepted; tree-reframe is next big improvement"
+pressure_option_a_note: "MGT1-L2-PR 2026-07-21 — no mandatory mini-debate; 2 same-item push → glass; IR not product"
+wave_l2pr: MGT1-L2-PR-W1-20260721
+w3_named_bar_note: "MGT1-L2-PR W3 — any named bar short-ack never clears; question-as-criterion fail; no post-halt down-class"
+wave_l2pr_w3: MGT1-L2-PR-W3-20260721
+w4_g4_note: "MGT1-L2-PR W4 — elevated+ open named bar before tools; prose risk not a bar"
+wave_l2pr_w4: MGT1-L2-PR-W4-20260721
